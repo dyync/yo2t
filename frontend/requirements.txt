@@ -1,3 +1,6 @@
+uvicorn
+fastapi
+python-multipart
 gradio
 transformers
 tokenizer
